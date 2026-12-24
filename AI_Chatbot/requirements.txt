@@ -1,6 +1,7 @@
 langchain
 langgraph
 langchain-community
+langchain-tavily
 langchain-core
 langchain-groq
 langchain-openai
