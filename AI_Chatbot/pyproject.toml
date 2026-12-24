@@ -1,5 +1,5 @@
 [project]
-name = "basic-chatbot"
+name = "ai-chatbot"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [project.scripts]
-basic-chatbot = "basic_chatbot:main"
+ai-chatbot = "ai_chatbot:main"
 
 [tool.uv.build-backend]
 module-name = "langgraphagenticai"

@@ -23,7 +23,7 @@ The Python version and package dependencies are declared in `pyproject.toml`;
 
 ## Installation and startup
 
-Run these commands from the `Basic_Chatbot` project directory:
+Run these commands from the `AI_Chatbot` project directory:
 
 ```powershell
 uv sync
@@ -43,12 +43,12 @@ uv run streamlit run app.py --server.port 8502
 
 1. Select a Groq model in the sidebar.
 2. Enter your Groq API key in the password field.
-3. Select the `Basic Chatbot` use case.
+3. Select the `AI Chatbot` use case.
 4. Enter a message in the chat input and submit it.
 5. Continue chatting; previous turns in this Streamlit session are included
    when the next message is sent to the model.
 
-The current UI supports Groq as its LLM provider and `Basic Chatbot` as its
+The current UI supports Groq as its LLM provider and `AI Chatbot` as its
 use case. The model selector is populated from the configuration file described
 below.
 
@@ -63,7 +63,7 @@ startup does not depend on the current working directory.
 | --- | --- |
 | `PAGE_TITLE` | Title displayed in the Streamlit page. |
 | `LLM_OPTION` | LLM provider options. The current application supports `groq`. |
-| `USECASE_OPTION` | Chatbot use-case options. The current graph supports `Basic Chatbot`. |
+| `USECASE_OPTION` | Chatbot use-case options. The current graph supports `AI Chatbot`. |
 | `GROC_MODEL_OPTION` | Comma-separated Groq model IDs shown in the sidebar. |
 
 For example, add model IDs as a comma-separated list:
