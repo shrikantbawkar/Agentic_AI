@@ -23,7 +23,7 @@ The Python version and package dependencies are declared in `pyproject.toml`;
 
 ## Installation and startup
 
-Run these commands from the `1-Basic_Chatbot` project directory:
+Run these commands from the `Basic_Chatbot` project directory:
 
 ```powershell
 uv sync

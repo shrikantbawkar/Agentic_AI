@@ -1,5 +1,5 @@
 [project]
-name = "1-basic-chatbot"
+name = "basic-chatbot"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -20,10 +20,10 @@ dependencies = [
 ]
 
 [project.scripts]
-1-basic-chatbot = "_1_basic_chatbot:main"
+basic-chatbot = "basic_chatbot:main"
 
 [tool.uv.build-backend]
-module-name = "_1_basic_chatbot"
+module-name = "langgraphagenticai"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
