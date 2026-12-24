@@ -1,4 +1,4 @@
-# LangGraph Agentic AI Basic Chatbot
+# LangGraph Agentic AI Chatbot
 
 A small conversational chatbot built with Streamlit, LangGraph, LangChain, and
 Groq. The Streamlit interface lets you choose a Groq model, enter your API key,
