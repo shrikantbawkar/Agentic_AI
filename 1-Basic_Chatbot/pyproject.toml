@@ -1,0 +1,30 @@
+[project]
+name = "1-basic-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shrikant Bawkar", email = "shrikantbawkar@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.16.1",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.6",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.6",
+    "streamlit>=1.69.0",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+1-basic-chatbot = "_1_basic_chatbot:main"
+
+[tool.uv.build-backend]
+module-name = "_1_basic_chatbot"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
