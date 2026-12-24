@@ -19,8 +19,7 @@ def loadAgenticAIUI():
         st.error("Failed to load user controls. Please check the configuration file.")
         return
 
-    if "chat_history" not in st.session_state:
-        st.session_state.chat_history = []
+    st.session_state.setdefault("chat_history", [])
 
     for message in st.session_state.chat_history:
         role = "assistant" if message.type == "ai" else "user"

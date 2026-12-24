@@ -32,4 +32,12 @@ class LoadStreamlitUI:
             usecase_options = self.config.get("USECASE_OPTION")
             self.user_controls["usecase_option"] = st.selectbox("Select Use Case Option:", usecase_options)
 
+            
+            # Load Groq Model options from config file
+            if self.user_controls["usecase_option"] == "Chatbot with Web":
+                os.environ["TAVILY_API_KEY"] = self.user_controls["TAVILY_API_KEY"] = st.session_state["TAVILY_API_KEY"] = st.text_input("Tavily API Key", type="password", key="tavily_api_key")
+
+                if not self.user_controls["TAVILY_API_KEY"]:
+                    st.warning("Please enter your Tavily API key to proceed. Dont have one? Get it from https://www.tavily.com/")
+            
         return self.user_controls
